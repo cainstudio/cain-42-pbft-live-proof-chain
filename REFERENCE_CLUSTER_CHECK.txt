@@ -1,0 +1,2 @@
+cain-mr-01: HEALTHY   replicas reachable 4/4, quorum 3, height 144,121, measured 2026-12-04T03:47:55Z, stale=False
+cain-mr-03: HEALTHY   replicas reachable 4/4, quorum 3, height 1,385,729, measured 2026-12-04T03:47:56Z, stale=False
